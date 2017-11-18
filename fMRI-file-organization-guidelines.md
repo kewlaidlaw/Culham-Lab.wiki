@@ -1,5 +1,3 @@
-# fMRI File Organization Guidelines #
-
 To make everyone's lives easier and keep your computer and your brains tidy, the Culham lab uses a specific file structure for organizing data files that come out of fMRI analysis using Brain Voyager. The below is a breakdown of which file types go in which folders. All data analysis should be found within a master Analysis folder, organized for each study (clearly named, and itself included in a reference database with metadata about the study itself). 
 
 Note that this organizational structure is currently only good for one participant; groups of participants will need a slightly different organization, TBD. 
